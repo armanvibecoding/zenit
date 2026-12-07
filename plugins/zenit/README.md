@@ -9,7 +9,7 @@ kurulu değilse yazı katmanı ffmpeg ile kalır.
 Kurulum (Claude Code içinde):
 
 ```
-/plugin marketplace add armanvibecoding/viral-urun-ekibi-market
+/plugin marketplace add armanvibecoding/zenit
 /plugin install zenit@zenit
 ```
 

@@ -7,7 +7,7 @@ Shopify ChatGPT'nin kendi bağlantısıyla, Çalışma modu şart). Betikler kod
 
 | Ne istiyorsun? | Ne indir | Nereye yükle |
 |---|---|---|
-| **ChatGPT plugin** (önerilen) | [Releases](https://github.com/armanvibecoding/viral-urun-ekibi-market/releases/latest) → `zenit-CHATGPT-v0.5.0.zip` (açma) | ChatGPT → **Plugins** → yükleme seçeneği |
+| **ChatGPT plugin** (önerilen) | [Releases](https://github.com/armanvibecoding/zenit/releases/latest) → `zenit-CHATGPT-v0.5.0.zip` (açma) | ChatGPT → **Plugins** → yükleme seçeneği |
 | **Proje** (plugin yoksa; claude.ai'de de olur) | bu klasördeki [`proje-paketi/`](../tools/chatgpt/project-pack/KURULUM.md) | ChatGPT ya da claude.ai → **Projects** |
 
 > **Güncelleme:** ChatGPT zip'i kendiliğinden güncellenmez. Yeni sürümde Releases'tan yeni zip'i indirip elle yükle; dosya adındaki `-vX.Y.Z` güncel sürümle aynı olmalı (Claude Code'da sürüm oturum açılışında yazılır).

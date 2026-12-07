@@ -6,7 +6,7 @@ Türkçe · [English](README.en.md)
 
 **Zenit: e-ticaret için doğrudan çalışan ekip. Ürünü bulur, kreatifi üretir, mağazayı kurar.**
 
-[![CI](https://github.com/armanvibecoding/viral-urun-ekibi-market/actions/workflows/ci.yml/badge.svg)](https://github.com/armanvibecoding/viral-urun-ekibi-market/actions/workflows/ci.yml)
+[![CI](https://github.com/armanvibecoding/zenit/actions/workflows/ci.yml/badge.svg)](https://github.com/armanvibecoding/zenit/actions/workflows/ci.yml)
 ![Sürüm 1.0.0](https://img.shields.io/badge/s%C3%BCr%C3%BCm-1.0.0-informational)
 [![Lisans: MIT](https://img.shields.io/badge/lisans-MIT-informational)](LICENSE)
 
@@ -19,7 +19,7 @@ Türkçe · [English](README.en.md)
 ## Kurulum
 
 ```
-/plugin marketplace add armanvibecoding/viral-urun-ekibi-market
+/plugin marketplace add armanvibecoding/zenit
 /plugin install zenit@zenit
 ```
 

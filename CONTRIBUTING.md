@@ -22,8 +22,8 @@ Tam metin: [docs/conventions.md](docs/conventions.md).
 ## 1. Yerelde kurulum (geliştirme için)
 
 ```sh
-git clone https://github.com/armanvibecoding/viral-urun-ekibi-market.git
-cd viral-urun-ekibi-market
+git clone https://github.com/armanvibecoding/zenit.git
+cd zenit
 ```
 
 Claude Code içinde yerel çalışma kopyanı katalog olarak ekle — böylece değişikliklerini yayına girmeden denersin:

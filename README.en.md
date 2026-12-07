@@ -6,7 +6,7 @@
 
 **Zenit: a direct-working team for e-commerce. It finds the product, makes the creative, builds the store.**
 
-[![CI](https://github.com/armanvibecoding/viral-urun-ekibi-market/actions/workflows/ci.yml/badge.svg)](https://github.com/armanvibecoding/viral-urun-ekibi-market/actions/workflows/ci.yml)
+[![CI](https://github.com/armanvibecoding/zenit/actions/workflows/ci.yml/badge.svg)](https://github.com/armanvibecoding/zenit/actions/workflows/ci.yml)
 ![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-informational)
 [![License: MIT](https://img.shields.io/badge/license-MIT-informational)](LICENSE)
 
@@ -19,7 +19,7 @@
 ## Install
 
 ```
-/plugin marketplace add armanvibecoding/viral-urun-ekibi-market
+/plugin marketplace add armanvibecoding/zenit
 /plugin install zenit@zenit
 ```
 

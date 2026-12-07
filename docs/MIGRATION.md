@@ -24,7 +24,7 @@ Kod adları (Captain, Hunter, Studio, Builder, Setup; maker, auditor, jury) ayn�
 1. Eskiyi kaldır: `/plugin uninstall viral-urun-ekibi@viral-urun-market` (ve varsa `viral-media`), sonra `/plugin marketplace remove viral-urun-market`.
 2. Yeniyi ekle:
    ```
-   /plugin marketplace add armanvibecoding/viral-urun-ekibi-market
+   /plugin marketplace add armanvibecoding/zenit
    /plugin install zenit@zenit
    ```
    İsteğe bağlı: `/plugin install zenit-media@zenit`.

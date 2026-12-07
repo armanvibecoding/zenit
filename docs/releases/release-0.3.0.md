@@ -29,7 +29,7 @@ ayrıntılar `referans/` dosyalarına taşındı. Hiçbir kapı ya da test kald�
 
 Claude Code:
 ```
-/plugin marketplace add armanvibecoding/viral-urun-ekibi-market
+/plugin marketplace add armanvibecoding/zenit
 /plugin install zenit@zenit
 ```
 Mevcut kullanıcılar: `/plugin` → Marketplaces → zenit → Update.

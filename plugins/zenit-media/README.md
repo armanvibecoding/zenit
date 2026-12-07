@@ -5,7 +5,7 @@ sayaç, UI kartı, altyazı) eklemek istediğinde gerekir. İçeriği HeyGen'in 
 (Apache-2.0, © HeyGen, Inc.), **değiştirilmeden** alınmıştır.
 
 ## Kurulum (iki satır)
-1. Ana eklenti: `/plugin marketplace add armanvibecoding/viral-urun-ekibi-market` → `/plugin install zenit@zenit`
+1. Ana eklenti: `/plugin marketplace add armanvibecoding/zenit` → `/plugin install zenit@zenit`
 2. Video efekti istiyorsan ek olarak: `/plugin install zenit-media@zenit`
 
 Ön koşul: Node.js 22+ ve Chrome (render yerelde yapılır; `npx hyperframes`). Ana eklentideki `setup` becerisi bunları ölçer ve

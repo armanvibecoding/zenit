@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Rename gate: the pre-rename names must not appear outside a short allow-list.
 
-Scans tracked and untracked (not ignored) text files. The GitHub repository slug ending in `-market`
-is allowed because the repository itself is not renamed. `--kendini-sina` proves the gate can fail.
+Scans tracked and untracked (not ignored) text files. The repository itself is now `armanvibecoding/zenit`,
+so the old repository slug is forbidden too. `--kendini-sina` proves the gate can fail.
 Exit codes: 0 pass, 1 fail, 2 could not run.
 """
 import os
@@ -15,9 +15,7 @@ import tempfile
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Built from pieces so this file does not contain the old names itself.
 ESKI = ("viral-urun-" + "ekibi", "viral-" + "media", "viral-urun-" + "market", "Viral Ürün " + "Ekibi", "Viral Urun " + "Ekibi", "Viral " + "Medya")
-DESEN = re.compile("(?:%s)" % "|".join(re.escape(e) for e in ESKI) + "(?!-market)", re.I)
-# viral-urun-market (marketplace id) must stay forbidden even though it ends in "-market".
-DESEN_MARKET = re.compile(re.escape("viral-urun-" + "market"), re.I)
+DESEN = re.compile("(?:%s)" % "|".join(re.escape(e) for e in ESKI), re.I)
 IZINLI = {
     "CHANGELOG.md",                                 # migration note
     "plugins/zenit/core/rules/name-map.tsv",        # old -> new rows
@@ -48,7 +46,7 @@ def tara(kok):
         try:
             with open(os.path.join(kok, f), encoding="utf-8") as fh:
                 for n, satir in enumerate(fh, 1):
-                    if DESEN.search(satir) or DESEN_MARKET.search(satir):
+                    if DESEN.search(satir):
                         hata.append("%s:%d" % (f, n))
         except (UnicodeDecodeError, OSError):
             continue  # binary file
