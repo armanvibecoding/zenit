@@ -14,7 +14,7 @@ Google Flow'da üretim, ffmpeg ile kurgu, kendiliğinden tutulan hafıza. Eklent
 | Nerede kullanıyorsun? | Ne indir / yaz | Nereye yükle |
 |---|---|---|
 | **Claude Code** (terminal, önerilen) | ZIP gerekmez: aşağıdaki iki `/plugin` komutu | Claude Code içinde |
-| **claude.ai veya Claude uygulaması** | [Releases](https://github.com/armanvibecoding/zenit/releases/latest) → `zenit-CLAUDE-v1.0.0.zip` (açma) | **Customize → Plugins → Add → Upload plugin** |
+| **claude.ai veya Claude uygulaması** | [Releases](https://github.com/armanvibecoding/zenit/releases/download/v1.0.0/zenit-CLAUDE-v1.0.0.zip) → `zenit-CLAUDE-v1.0.0.zip` (açma) | **Customize → Plugins → Add → Upload plugin** |
 
 Claude ZIP'inde tam ana eklenti vardır (5 beceri, ajanlar, kancalar, ortak bilgi). Video efekti (HyperFrames) isteğe bağlı ayrı pakettir: `zenit-media-CLAUDE-v0.1.0.zip`. Ajanlar ve kancalar Cowork ile Claude Code'da çalışır;
 claude.ai sohbeti bunları hata vermeden yok sayar (resmî doküman: [claude.com/docs/plugins/build](https://claude.com/docs/plugins/build)).

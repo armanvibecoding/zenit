@@ -16,6 +16,15 @@ Türkçe · [English](README.en.md)
 2. **Kreatif üretir.** Senaryo, başlangıç kareleri, klipler, ffmpeg kurgusu; her adımda ölçüm kapısı.
 3. **Mağaza kurar.** Plan, görseller, site metinleri ve Shopify kurulumu; sonunda site denetimi.
 
+## Tek tıkla indir
+
+| Nerede kullanacaksın | İndir | Nasıl yüklenir |
+|---|---|---|
+| **Claude** (claude.ai, Claude masaüstü uygulaması) | [⬇️ zenit-CLAUDE-v1.0.0.zip](https://github.com/armanvibecoding/zenit/releases/download/v1.0.0/zenit-CLAUDE-v1.0.0.zip) | Customize → Plugins → Add → Upload plugin → ZIP'i seç (açma) |
+| **Claude, hareketli yazı/efekt (isteğe bağlı)** | [⬇️ zenit-media-CLAUDE-v0.1.0.zip](https://github.com/armanvibecoding/zenit/releases/download/v1.0.0/zenit-media-CLAUDE-v0.1.0.zip) | aynı yerden ikinci eklenti olarak yükle |
+| **ChatGPT** | [⬇️ zenit-CHATGPT-v1.0.0.zip](https://github.com/armanvibecoding/zenit/releases/download/v1.0.0/zenit-CHATGPT-v1.0.0.zip) | ChatGPT → Plugins → yükleme seçeneği → ZIP'i seç (açma) |
+| **Claude Code** (terminal) | indirme yok | aşağıdaki iki komutu sohbete yaz, sonra Claude Code'u yeniden başlat |
+
 ## Kurulum
 
 ```
