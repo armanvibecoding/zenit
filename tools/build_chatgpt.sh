@@ -462,6 +462,8 @@ print("beceri: %d (%d iş akışı + %d rol becerisi [%s] + ekip-bilgi) · mod d
       % (len(tum_beceri) + 1, len(skill_adlari), len(ajanlar), ", ".join(ajanlar), sum(len(v) for v in mod_say.values())))
 PY
 
+# zenit-media (HyperFrames, Apache-2.0) is embedded byte-for-byte so one ZIP carries everything.
+python3 -I "$KOK/tools/embed_media.py" "$HEDEF" || exit 1
 # Reproducible ZIP: fixed timestamp, sorted file list, no extra fields.
 find "$HEDEF" -exec touch -h -t 202601010000 {} +
 ( cd "$DIST/chatgpt" && find zenit -type f | LC_ALL=C sort | zip -q -X -@ "$ZIP" )
@@ -469,5 +471,5 @@ ADET=$(find "$HEDEF" -type f | wc -l | tr -d ' ')
 BOYUT=$(wc -c < "$ZIP" | tr -d ' ')
 echo "klasör: $HEDEF ($ADET dosya)"
 echo "zip: $ZIP ($BOYUT bayt)"
-# Gate: size ceiling (no official limit found; safe ceiling 2.5 MB, fonts and style anchor ~1 MB).
-[ "$BOYUT" -le 2621440 ] || { echo "HATA: zip $BOYUT bayt > 2621440"; exit 1; }
+# Gate: size ceiling (no official limit found; 2.5 MB core + ~2 MB embedded zenit-media -> safe ceiling 6 MB).
+[ "$BOYUT" -le 6291456 ] || { echo "HATA: zip $BOYUT bayt > 6291456"; exit 1; }

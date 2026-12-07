@@ -31,7 +31,7 @@ Plugin yüklenemezse Proje yolu (`proje-paketi/KURULUM.md`, 10 dakika) aynı bil
 | Google Flow ile klip üretimi | Otomatik yükleme yok | Ekip prompt verir, Flow'da sen üretirsin; klipleri sohbete yüklersin |
 | ffmpeg kurgusu | Kod yorumlayıcıda | Klipleri yükle; ffmpeg'i kullanmadan önce `ffmpeg -version` ile ölçtür |
 | Alt ajanlar, oturum kancası, otomatik `.ekip/` hafızası | Yok | Hafıza DURUM bloğu + DEVAM KARTI ile taşınır |
-| Hareketli tasarım (HyperFrames, `zenit-media` eklentisi) | Pakette yok | Yerel Node 22+ ve Chrome ister; Claude Code parçasını kullan |
+| Hareketli tasarım (HyperFrames) | Pakette var (değiştirilmeden, Apache-2.0) | Render yerel Node 22+ ve Chrome ister; ChatGPT içinde render edemez, tarif ve HTML üretir |
 | Shopify bağlantısı | ChatGPT'nin kendi bağlantısı | Çalışma modunda bağla; `.mcp.json` pakete girmez |
 
 Tam liste `captain` becerisinin başındadır. Tam hat (otomatik gezinme, 3 ajan ve 28 mod, hafıza) için [Claude parçası](install-claude.md).

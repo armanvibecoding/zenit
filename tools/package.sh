@@ -34,7 +34,9 @@ cp -R "$E" "$STAGE/zenit"
 find "$STAGE" \( -name '.DS_Store' -o -name '__pycache__' -o -name '*.pyc' -o -name '.pytest_cache' -o -name '*_test.py' -o -name 'kirma_testi*' \
   -o -name 'break_test.py' -o -name 'test_hikaye.py' \) -prune -exec rm -rf {} +
 find "$STAGE" -type d \( -name tests -o -name exams \) -prune -exec rm -rf {} +
+python3 -I "$KOK/tools/embed_media.py" "$STAGE/zenit" || exit 1
 ( cd "$STAGE" && zip -qr -X "$CLAUDE_ZIP" zenit )
+unzip -l "$CLAUDE_ZIP" | grep -q ' zenit/skills/hyperframes/SKILL.md$' || { echo "HATA: Claude ZIP'inde gömülü HyperFrames yok"; exit 1; }
 # Verification: manifest in place, no forbidden bin/, no test/exam file leaked
 unzip -l "$CLAUDE_ZIP" | grep -q ' zenit/.claude-plugin/plugin.json$' || { echo "HATA: ZIP içinde manifest yok"; exit 1; }
 unzip -l "$CLAUDE_ZIP" | grep -q ' zenit/bin/' && { echo "HATA: ZIP içinde bin/ var"; exit 1; }

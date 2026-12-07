@@ -21,9 +21,10 @@
 | Where | Download | How to install |
 |---|---|---|
 | **Claude** (claude.ai, Claude desktop app) | [⬇️ zenit-CLAUDE-v1.0.0.zip](https://github.com/armanvibecoding/zenit/releases/download/v1.0.0/zenit-CLAUDE-v1.0.0.zip) | Customize → Plugins → Add → Upload plugin → pick the ZIP (do not unzip) |
-| **Claude, motion/effects (optional)** | [⬇️ zenit-media-CLAUDE-v0.1.0.zip](https://github.com/armanvibecoding/zenit/releases/download/v1.0.0/zenit-media-CLAUDE-v0.1.0.zip) | upload as a second plugin the same way |
 | **ChatGPT** | [⬇️ zenit-CHATGPT-v1.0.0.zip](https://github.com/armanvibecoding/zenit/releases/download/v1.0.0/zenit-CHATGPT-v1.0.0.zip) | ChatGPT → Plugins → upload → pick the ZIP (do not unzip) |
 | **Claude Code** (terminal) | no download | type the two commands below in the chat, then restart Claude Code |
+
+Motion and effects skills (HyperFrames) are already inside both ZIPs, no separate upload.
 
 ## Install
 
