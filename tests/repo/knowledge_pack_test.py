@@ -78,7 +78,13 @@ def main(argv):
     yasaklar = yasak_desenleri()
     hata = []
     if yasaklar is None or not yasaklar:
-        hata.append("yasak.txt okunamadı/boş: kara liste kapısı ÖLÇÜLEMEDİ")
+        if os.environ.get("GITHUB_ACTIONS") == "true" and not os.path.exists(YASAK):
+            # Same rule as the CI privacy step: the personal blacklist lives outside the repo and is never
+            # uploaded, so CI cannot measure it. Locally a missing/empty blacklist still FAILS.
+            print("ATLANDI: kara liste bu CI çalıştırıcısında yok (yerelde zorunlu); diğer desenler ölçülüyor")
+            yasaklar = []
+        else:
+            hata.append("yasak.txt okunamadı/boş: kara liste kapısı ÖLÇÜLEMEDİ")
     if not os.path.isfile(yol):
         print("KALDI: tsv yok")
         return 1
